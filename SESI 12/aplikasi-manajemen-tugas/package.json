@@ -1,0 +1,12 @@
+{
+  "name": "aplikasi-manajemen-tugas",
+  "version": "1.0.0",
+  "description": "Aplikasi Manajemen Tugas (Todo List) dengan fitur Login, Logout, CRUD Pengguna & Tugas, serta Riwayat Aktivitas",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

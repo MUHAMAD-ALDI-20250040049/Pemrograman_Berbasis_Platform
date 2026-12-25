@@ -1,0 +1,14 @@
+{
+  "name": "praktik-tmdb-api",
+  "version": "1.0.0",
+  "description": "Praktikum Sesi 12 - Public API, validasi, dan error handling dengan Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
